@@ -1,0 +1,9 @@
+# pensamento-computacional--1ano
+print("=== VERIFICADOR DE IDADE===")
+idade = int(input("Digite sua idade:"))
+if idade <12:
+print(" Você é uma criança.")
+elifidade < 60:
+print(" Você é adulto.")
+else:
+print(" Você é idoso.")
